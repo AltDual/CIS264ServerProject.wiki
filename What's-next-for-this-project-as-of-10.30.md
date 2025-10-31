@@ -1,4 +1,4 @@
-0. (Everyone can) get an 511 open data API
+0. (Everyone can) get a 511 open data API
 
 1. Reasearch how we can run python scripts on a browser  
 Potentially using PyScript
