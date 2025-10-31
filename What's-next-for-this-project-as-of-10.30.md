@@ -1,6 +1,6 @@
 0. (Everyone can) get an 511 open data API
 
-1. Reasearch how can we run python scripts on a browser  
+1. Reasearch how we can run python scripts on a browser  
 Potentially using PyScript
 
 2. Modify the encoder.py file in the json library so that the output temp.json containing the live data can be more compact and take less memory space
