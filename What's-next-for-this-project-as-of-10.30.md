@@ -7,9 +7,9 @@ Potentially using PyScript
 
 3. Implement an algorithm that identifies the dormant buses waiting on the two end points, so that we do not consider these data in our modal.
 
-4. Develop an algorithm that lookup the data in temp.json
-input: stopID that the user board the bus, and the buses currently running
-output: time for the bus to arrive at that stop, based on historical data
+4. Develop an algorithm that lookup the data in temp.json  
+input: stopID that the user board the bus, and the buses currently running  
+output: time for the bus to arrive at that stop, based on historical data  
   
   
 **What we have now:**
