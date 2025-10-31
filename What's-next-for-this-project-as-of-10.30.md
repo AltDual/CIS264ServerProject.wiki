@@ -26,8 +26,8 @@ latlon: 0 is latitude, 1 is longitude
 
 ## StopCleaner.py  
 purpose: present bus stops in order  
-input: a json file containing all the bus stops of 250 nonsequentially.  
-output: a numpy array showing the bus stops in sequence  
+input: a json file containing all the bus stops of 250 out of order.  
+output: a numpy array showing bus stops in the correct sequence  
 
 ## haversine.py  
 contains a function to calculate the distance between two points on earth  
