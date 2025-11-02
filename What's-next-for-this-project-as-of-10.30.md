@@ -32,6 +32,5 @@ output: a numpy array showing bus stops in the correct sequence
 ## haversine.py  
 contains a function to calculate the distance between two points on earth  
 
-## Collecting real-time data  
-intervaltest.py (use 511 open API, faster than SamTrans Live Map API)  
-fetchBus.py (deprecated, uses SamTrans Live Map API)  
+## Collecting real-time data   
+fetchBus.py
